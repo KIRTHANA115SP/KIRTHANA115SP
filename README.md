@@ -1,136 +1,130 @@
-# Hey, I'm Kirthana 👋
-
-### AI/ML Developer | Deep Learning Enthusiast | Research-Oriented Engineer
+\<!-- ═══════════════ HEADER ═══════════════ -->
 
 \<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:301E67,100:00D4FF&height=200&section=header&text=Building%20Intelligent%20Systems&fontSize=32&fontColor=ffffff&animation=fadeIn&fontAlignY=38](https://capsule-render.vercel.app/api?type=waving\&color=0:090979,50:301E67,100:00D4FF\&height=200\&section=header\&text=Building%20Intelligent%20Systems\&fontSize=32\&fontColor=ffffff\&animation=fadeIn\&fontAlignY=38)" width="100%" />
+&#x20; \<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:080D19,50:101D36,100:063B55&height=180&section=header&text=KIRTHANA&fontSize=55&fontColor=EAF6FF&fontAlignY=45&desc=AI%20%2F%20MACHINE%20LEARNING%20%2F%20RESEARCH&descSize=13&descColor=42D9FF&descAlignY=72](https://capsule-render.vercel.app/api?type=rect\&color=0:080D19,50:101D36,100:063B55\&height=180\&section=header\&text=KIRTHANA\&fontSize=55\&fontColor=EAF6FF\&fontAlignY=45\&desc=AI%20%2F%20MACHINE%20LEARNING%20%2F%20RESEARCH\&descSize=13\&descColor=42D9FF\&descAlignY=72)" width="100%"/>
 \</p>
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&width=600&lines=Exploring+Artificial+Intelligence;Building+Machine+Learning+Systems;Working+with+Neural+Networks;Turning+Research+Into+Reality](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=19\&duration=3000\&pause=1000\&color=00D4FF\&center=true\&vCenter=true\&width=600\&lines=Exploring+Artificial+Intelligence;Building+Machine+Learning+Systems;Working+with+Neural+Networks;Turning+Research+Into+Reality)" />
-\</p>
+\<h3 align="center">Engineering intelligence. Exploring possibilities.\</h3>
+
+\<p align="center">   \<samp>AI/ML Developer · Deep Learning Enthusiast · Research Explorer\</samp> \</p>
+
+\<p align="center">   \<a href="[https://github.com/YOUR_USERNAME](https://github.com/YOUR_USERNAME)">     \<img src="[https://img.shields.io/badge/PROFILE-080D19?style=flat-square&logo=github&logoColor=42D9FF](https://img.shields.io/badge/PROFILE-080D19?style=flat-square\&logo=github\&logoColor=42D9FF)"/>   \</a>   \<img src="[https://img.shields.io/badge/FOCUS-ARTIFICIAL%20INTELLIGENCE-080D19?style=flat-square&labelColor=080D19&color=063B55](https://img.shields.io/badge/FOCUS-ARTIFICIAL%20INTELLIGENCE-080D19?style=flat-square\&labelColor=080D19\&color=063B55)"/>   \<img src="[https://img.shields.io/badge/MINDSET-BUILD%20%26%20RESEARCH-080D19?style=flat-square&labelColor=080D19&color=063B55](https://img.shields.io/badge/MINDSET-BUILD%20%26%20RESEARCH-080D19?style=flat-square\&labelColor=080D19\&color=063B55)"/> \</p>
 
 ---
 
-## `$ whoami`
+### 01 / ABOUT ME
 
-```python
-class Developer:
-    def __init__(self):
-        self.name = "Kirthana"
-        self.role = "AI/ML Developer"
-        self.interests = [
-            "Artificial Intelligence",
-            "Machine Learning",
-            "Deep Learning",
-            "Neural Signal Processing",
-            "Research & Development"
-        ]
-        self.current_focus = "Building intelligent systems"
+I'm Kirthana, an aspiring AI/ML engineer interested in understanding how intelligent systems learn, process information, and solve complex problems.
 
-    def say_hello(self):
-        print("Welcome to my GitHub universe!")
+My interests lie in the intersection of machine learning, neural networks, signal processing, and experimental research.
 
-me = Developer()
-me.say_hello()
-```
+- Exploring deep learning architectures and neural computation.
+- Building practical AI/ML applications.
+- Experimenting with EEG signal processing and classification.
+- Turning research ideas into working implementations.
 
-I'm passionate about exploring intelligent systems, understanding complex data patterns, and developing AI-driven solutions to real-world problems.
-
-I enjoy working at the intersection of machine learning, neural networks, signal processing, and research.
+**Current direction:** Intelligent systems, neural signal analysis, and advanced machine learning.
 
 ---
 
-## `$ ls ./featured-projects`
+### 02 / SELECTED WORK
 
-### 🧠 NEUROSYNC — Neural Signal Intelligence
+\<table>
+\<tr>
+\<td width="50%" valign="top">
 
-**EEG-Based Cognitive Signal Analysis**
+\<h3>01. NEUROSYNC\</h3>
 
-An experimental research-oriented deep learning project focused on decoding neural signal patterns using EEG data.
+\<sub>NEURAL SIGNAL INTELLIGENCE\</sub>
 
-- EEG signal preprocessing and feature extraction
-- PhysioNet EEG dataset exploration
-- EEGNet-based classification
-- Leave-One-Subject-Out (LOSO) evaluation
-- Exploring spatial, temporal and frequency feature fusion
+An EEG-based research project exploring neural signal patterns through deep learning and subject-independent classification.
 
-**Tech:** Python · MNE · NumPy · SciPy · PyTorch · Scikit-learn
+**Exploring**
 
-### ✈️ AI-Based Aircraft Sensor Fault Detection System
+- EEG preprocessing with MNE
+- EEGNet architecture
+- Leave-One-Subject-Out evaluation
+- Spatial-temporal-frequency fusion
 
-An AI/ML project focused on identifying aircraft sensor faults and exploring Remaining Useful Life (RUL) prediction.
+**Stack:** Python · MNE · PyTorch · SciPy
 
-- Machine learning-based fault detection
-- Predictive maintenance concepts
-- Remaining Useful Life prediction
+\<a href="[https://github.com/YOUR_USERNAME/NEUROSYNC](https://github.com/YOUR_USERNAME/NEUROSYNC)">↗ EXPLORE PROJECT\</a>
+
+\</td>
+\<td width="50%" valign="top">
+
+\<h3>02. AIRCRAFT AI\</h3>
+
+\<sub>PREDICTIVE FAULT DETECTION\</sub>
+
+An AI-based aircraft sensor fault detection system with predictive maintenance and Remaining Useful Life estimation.
+
+**Implemented**
+
+- Sensor fault classification
+- RUL prediction
+- Machine learning models
 - Interactive Streamlit dashboard
 
-**Tech:** Python · Machine Learning · Scikit-learn · Streamlit
+**Stack:** Python · Scikit-learn · Streamlit
+
+\<a href="[https://github.com/YOUR_USERNAME/YOUR_AIRCRAFT_REPO](https://github.com/YOUR_USERNAME/YOUR_AIRCRAFT_REPO)">↗ EXPLORE PROJECT\</a>
+
+\</td> \</tr> \</table>
 
 ---
 
-## `$ tech_stack --list`
-
-**Languages**
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,cpp,java](https://skillicons.dev/icons?i=python,cpp,java)" />
-\</p>
-
-**AI / Machine Learning**
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn](https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn)" />
-\</p>
-
-**Tools & Development**
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=vscode,git,github,streamlit](https://skillicons.dev/icons?i=vscode,git,github,streamlit)" />
-\</p>
-
-**Libraries & Frameworks**
-
-`NumPy` · `Pandas` · `SciPy` · `MNE` · `Matplotlib` · `Scikit-learn`
-
----
-
-## `$ current_research_interests`
-
-- Neural Signal Processing
-- EEG-Based Classification
-- Deep Learning Architectures
-- CNN and LSTM Networks
-- Attention Mechanisms and Transformers
-- Explainable Artificial Intelligence
-- Predictive Analytics
-
----
-
-## `$ github --stats`
-
-\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D4FF&icon_color=00D4FF](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=00D4FF\&icon_color=00D4FF)" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D4FF](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME\&layout=compact\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=00D4FF)" /> \</p>
-
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true&background=0D1117&ring=00D4FF&fire=00D4FF&currStreakLabel=00D4FF](https://streak-stats.demolab.com?user=YOUR_USERNAME\&theme=tokyonight\&hide_border=true\&background=0D1117\&ring=00D4FF\&fire=00D4FF\&currStreakLabel=00D4FF)" width="70%" /> \</p>
-
----
-
-## `$ connect --with-me`
+### 03 / TECHNOLOGY STACK
 
 \<p align="center">
-&#x20; \<a href="[https://github.com/YOUR_USERNAME](https://github.com/YOUR_USERNAME)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge\&logo=github\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://www.linkedin.com/in/YOUR_LINKEDIN/](https://www.linkedin.com/in/YOUR_LINKEDIN/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=00D4FF](https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge\&logo=linkedin\&logoColor=00D4FF)" />
-&#x20; \</a>
+&#x20; \<b>LANGUAGES\</b>\<br/>\<br/>
+&#x20; \<img src="[https://skillicons.dev/icons?i=python&theme=dark](https://skillicons.dev/icons?i=python\&theme=dark)" height="42"/>
 \</p>
 
 \<p align="center">
-&#x20; \<i>"The goal is not just to build intelligent machines, but to understand intelligence itself."\</i>
+&#x20; \<b>AI / MACHINE LEARNING\</b>\<br/>\<br/>
+&#x20; \<img src="[https://skillicons.dev/icons?i=pytorch,sklearn&theme=dark](https://skillicons.dev/icons?i=pytorch,sklearn\&theme=dark)" height="42"/>
 \</p>
 
 \<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,50:301E67,100:090979&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:00D4FF,50:301E67,100:090979\&height=100\&section=footer)" width="100%" />
+&#x20; \<b>DEVELOPMENT & TOOLS\</b>\<br/>\<br/>
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode&theme=dark](https://skillicons.dev/icons?i=git,github,vscode\&theme=dark)" height="42"/>
+\</p>
+
+\<p align="center">
+&#x20; \<sub>NumPy · SciPy · MNE · Matplotlib · Streamlit\</sub>
+\</p>
+
+---
+
+### 04 / GITHUB ACTIVITY
+
+\<p align="center">
+&#x20; \<img width="48%" src="[https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&bg_color=080D19&title_color=42D9FF&text_color=C4D2E5&icon_color=42D9FF&rank_icon=github](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME\&show_icons=true\&hide_border=true\&bg_color=080D19\&title_color=42D9FF\&text_color=C4D2E5\&icon_color=42D9FF\&rank_icon=github)"/>
+&#x20; \<img width="48%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&bg_color=080D19&title_color=42D9FF&text_color=C4D2E5](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME\&layout=compact\&hide_border=true\&bg_color=080D19\&title_color=42D9FF\&text_color=C4D2E5)"/>
+\</p>
+
+\<p align="center">
+&#x20; \<img width="75%" src="[https://streak-stats.demolab.com?user=YOUR_USERNAME&hide_border=true&background=080D19&stroke=1D3450&ring=42D9FF&fire=42D9FF&currStreakLabel=42D9FF&sideLabels=C4D2E5&dates=71839C&currStreakNum=FFFFFF&sideNums=FFFFFF](https://streak-stats.demolab.com?user=YOUR_USERNAME\&hide_border=true\&background=080D19\&stroke=1D3450\&ring=42D9FF\&fire=42D9FF\&currStreakLabel=42D9FF\&sideLabels=C4D2E5\&dates=71839C\&currStreakNum=FFFFFF\&sideNums=FFFFFF)"/>
+\</p>
+
+---
+
+### 05 / BEYOND THE CODE
+
+```text
+INTERESTS     Neural Networks / Computational Intelligence
+RESEARCH      EEG / Signal Processing / Deep Learning
+APPROACH      Experiment → Analyze → Improve → Repeat
+PHILOSOPHY    Stay curious. Build relentlessly.
+```
+
+---
+
+\<p align="center">   \<b>LET'S CONNECT\</b>\<br/>\<br/>   \<a href="[https://github.com/YOUR_USERNAME](https://github.com/YOUR_USERNAME)">     \<img src="[https://img.shields.io/badge/GITHUB-080D19?style=for-the-badge&logo=github&logoColor=42D9FF](https://img.shields.io/badge/GITHUB-080D19?style=for-the-badge\&logo=github\&logoColor=42D9FF)"/>   \</a>   \<a href="[https://www.linkedin.com/in/YOUR_LINKEDIN/](https://www.linkedin.com/in/YOUR_LINKEDIN/)">     \<img src="[https://img.shields.io/badge/LINKEDIN-080D19?style=for-the-badge&logo=linkedin&logoColor=42D9FF](https://img.shields.io/badge/LINKEDIN-080D19?style=for-the-badge\&logo=linkedin\&logoColor=42D9FF)"/>   \</a> \</p>
+
+\<p align="center">   \<sub>Curiosity is the beginning of every breakthrough.\</sub> \</p>
+
+\<p align="center">
+&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:063B55,50:101D36,100:080D19&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:063B55,50:101D36,100:080D19\&height=100\&section=footer)" width="100%"/>
 \</p>
