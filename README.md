@@ -80,7 +80,7 @@ AWS · Azure · GCP certified · Docker · CI/CD · Power BI for analytics
 
 <div align="center">
 
-![AWS(https://www.credly.com/badges/b32dda5a-8a55-4fff-bb52-2f201386d27d/linked_in?t=tfjln7)](https://img.shields.io/badge/AWS-Certified-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
+[!AWS(https://www.credly.com/badges/b32dda5a-8a55-4fff-bb52-2f201386d27d/linked_in?t=tfjln7)](https://img.shields.io/badge/AWS-Certified-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
 ![Cisco](https://img.shields.io/badge/Cisco-Cybersecurity-049FD9?style=for-the-badge&logo=cisco&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-Certified-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![Amazon HackOn](https://img.shields.io/badge/Amazon_HackOn-Round_2_Qualifier-232F3E?style=for-the-badge&logo=amazon&logoColor=white)
