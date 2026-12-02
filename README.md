@@ -76,39 +76,6 @@ AWS · Azure · GCP certified · Docker · CI/CD · Power BI for analytics
 
 </details>
 
-## 🚀 Featured Projects
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🧬 Developer Skill Drift Detection</h3>
-      <p>Capstone system that detects how a developer's skills evolve and drift over time.</p>
-      <sub><code>Python</code> · <code>ML</code> · <code>Full-Stack</code></sub><br/>
-      <a href="https://github.com/YOUR_USERNAME/REPO_NAME">View repo →</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🔧 Project Two</h3>
-      <p>One-line pitch: what it does and why it matters.</p>
-      <sub><code>Tech</code> · <code>Tech</code> · <code>Tech</code></sub><br/>
-      <a href="https://github.com/YOUR_USERNAME/REPO_NAME">View repo →</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🔧 Project Three</h3>
-      <p>One-line pitch: what it does and why it matters.</p>
-      <sub><code>Tech</code> · <code>Tech</code> · <code>Tech</code></sub><br/>
-      <a href="https://github.com/YOUR_USERNAME/REPO_NAME">View repo →</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🔧 Project Four</h3>
-      <p>One-line pitch: what it does and why it matters.</p>
-      <sub><code>Tech</code> · <code>Tech</code> · <code>Tech</code></sub><br/>
-      <a href="https://github.com/YOUR_USERNAME/REPO_NAME">View repo →</a>
-    </td>
-  </tr>
-</table>
-
 ## 🏅 Credentials
 
 <div align="center">
@@ -119,17 +86,6 @@ AWS · Azure · GCP certified · Docker · CI/CD · Power BI for analytics
 ![Cisco](https://img.shields.io/badge/Cisco-Cybersecurity-049FD9?style=for-the-badge&logo=cisco&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-Certified-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![Amazon HackOn](https://img.shields.io/badge/Amazon_HackOn-Round_2_Qualifier-232F3E?style=for-the-badge&logo=amazon&logoColor=white)
-
-</div>
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f0c29" alt="stats"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f0c29" alt="languages"/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true&background=0f0c29" alt="streak"/>
 
 </div>
 
