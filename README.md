@@ -31,7 +31,7 @@
 
 | | |
 |---|---|
-| 🔭 **Building** | Developer Skill Drift Detection (capstone), tracking how engineers' skills shift over time |
+| 🔭 **Building** | RAG PROJECTS, tracking how engineers' skills shift over time |
 | 🌱 **Learning** | Deeper ML systems, cloud-native security |
 | 💬 **Ask me about** | React, Python, AWS/Azure/GCP, applied ML, security basics |
 | 📫 **Reach me** | [LinkedIn](https://www.linkedin.com/in/kirthana-sp-601048277/) ·|
